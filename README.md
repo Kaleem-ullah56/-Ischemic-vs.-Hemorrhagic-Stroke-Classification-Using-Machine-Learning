@@ -2,9 +2,11 @@
 A machine learning project that can be used to classify stroke cases as Ischemic or Hemorrhagic which is based on patient medical data.
 
 ----------------PROJECT INTRO -------------------
+
 **Course:** Machine Learning, 4th Semester
-**Student:** M. Kaleem-ullah
-             Kumail Abbas
+
+**Student:** M. Kaleem-ullah , 
+             Kumail Abbas ,
              Muhammad Ali
 
 
